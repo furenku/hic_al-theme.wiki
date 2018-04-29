@@ -1,0 +1,2 @@
+- **site_location** - taxonomy term ID - _int_ - _(default: **NULL**)_
+- **number** - number of posts - _int_ - _(default: **2**)_

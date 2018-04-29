@@ -1,0 +1,2 @@
+- **image** - Image Path - _String_ - _(default: **NULL**)_
+- **contain** - Respect proportions - _bool_ - _(default: **false**)_

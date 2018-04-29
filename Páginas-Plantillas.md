@@ -1,0 +1,46 @@
+Actividad
+
+- **Actividad** - _Activity_
+  - Noticias - _Archive_
+  - Eventos - _Archive_
+  - Solidaridad - _Archive_
+  - Convocatorias - _Archive_
+  - Artículos - _Term_
+- **Membresía** - _Membership_
+  - Actividad - _Member Activity_
+  - La palabra de miembr@s y amig@s - _Term_
+  - HIC en América Latina _Members_
+  - HIC en el mundo _Page_
+  - Contribuye _Page_
+  - Nuevos Miembros _Page_
+- **Iniciativas** - *Working_groups*
+  - Comités populares _Working Group_
+  - Fortalecimiento de capacidades _Working Group_
+  - Observatorio Hábitat III _Working Group_
+  - Plataforma Global por el Derecho a la Ciudad _Working Group_
+  - Producción Social del Hábitat _Working Group_
+- **Biblioteca** - _Library_
+  - Publicaciones de HIC - _Publications_
+  - Miembros - _Member Library_
+  - Multimedia - _Media Types_
+  - Documentos - _Documents_
+  - Mapas - _Maps_
+  - Infográficos - _Infographics_
+  - Diseño - _Design_
+  - Glosario - _Glossary_
+- **Acerca de HIC** - _About_hic_
+  - Temas - _Thematic Areas_
+    - Ambiente sustentable - _Microsite_
+    - Derecho a la ciudad - _Microsite_
+    - Derecho a la vivienda y al territorio - _Microsite_
+    - Equidad de género - _Microsite_
+    - Producción Social del Hábitat - _Microsite_
+  - La coalición - _Page_
+    - Historia - _Page_
+      - Equipo - _Page_
+      - Estructuras - _Page_
+      - Donantes - _Page_
+      - Lineamientos estratégicos - _Page_
+  - Documentos - _Documents_
+  - Boletín de Noticias de HIC-AL - _Archive_
+  - Contacto - _Page_

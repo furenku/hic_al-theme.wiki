@@ -1,0 +1,2 @@
+- **text** - Display text - _String_ - _(default: **NULL**)_
+- **font_size** - Font Size (xs,s,m,l,xl) - _String_ - _(default: **m**)_

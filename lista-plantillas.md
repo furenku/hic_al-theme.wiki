@@ -1,0 +1,27 @@
+# Plantillas
+
+- Header - *header.php*
+- Footer - *footer.php*
+- Home - *home.php*
+- [Microsite](Microsite Template) - *single-microsite.php*
+- Membership - *sections/microsite.php*
+- Working Groups - *sections/working_group.php*
+- Library - *sections/library.php*
+- About HIC - *sections/about_hIC.php*
+- Thematic Areas - *sections/thematic_area.php*
+- Theme Templates - *single-microsite.php*
+- Author Archive - *author.php*
+- Country Archive (Term?)
+- Single - *single.php*
+- Page - *page.php*
+- Activity - *activity.php*
+- Term - *term.php*
+- Member Activity - *member.php*
+- Publications - *publications.php*
+- Member Library - *member.php*
+- Documents - *archive-document.php*
+- Media Types - *archive-media_type.php*
+- Maps - *archive-map.php*
+- Infographics - *archive-infographic.php*
+- Design - *archive-design.php*
+- Glossary - *archive-glossary_term.php*
