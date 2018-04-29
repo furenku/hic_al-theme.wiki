@@ -13,4 +13,4 @@
   - Town
 - Coordinates
   - Latitude
-  - Longitude 
+  - Longitude

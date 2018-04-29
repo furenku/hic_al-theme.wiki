@@ -1,1 +1,3 @@
-Welcome to the hic_al-theme wiki!
+- Guía de Contenidos
+  - [[General|Guía-CMS-General]]
+  - [[Inicio|Guía-CMS-Inicio]]
